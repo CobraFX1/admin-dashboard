@@ -140,3 +140,20 @@ button {
 .announcements h3 {
   margin-bottom: 2rem;
 }
+.announ-con h1, .trending-con h1{
+  font-size: 1.2rem;
+}
+.announcements > div, .trending > div {
+  padding: 1.5rem;
+}
+.announ-con, .trending-con {
+  margin-bottom: 1rem;
+  margin-top: 1rem;
+}
+.no {
+  margin-top: 0;
+}
+.trending {
+  display: grid;
+  gap: 1rem;
+}
