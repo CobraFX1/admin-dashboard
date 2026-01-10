@@ -1,6 +1,6 @@
 Things left to complete the website
 
-- Complete the resizing for the announements and trending sections
+- Complete the resizing for the announements and trending sections Done
 - Get the neccessary fonts and apply them
 - Get the icons and apply them
 - Get the images and apply them

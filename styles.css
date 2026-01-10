@@ -129,9 +129,9 @@ button {
 }
 .other > div > div {
   background-color: white;
-  height: 15rem;
   width: 15rem;
   border-radius: 1rem;
+  padding: 2rem;
 }
 /* .other > div h1{
   font-size: 0.7rem;
@@ -141,10 +141,10 @@ button {
   margin-bottom: 2rem;
 }
 .announ-con h1, .trending-con h1{
-  font-size: 1.2rem;
+  font-size: 1rem;
 }
 .announcements > div, .trending > div {
-  padding: 1.5rem;
+  padding: 2rem;
 }
 .announ-con, .trending-con {
   margin-bottom: 1rem;
@@ -156,4 +156,7 @@ button {
 .trending {
   display: grid;
   gap: 1rem;
+}
+.trending > div {
+  height: 16rem;
 }
