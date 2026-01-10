@@ -114,7 +114,7 @@ body {
 .header-con {
   display: grid;
   grid-template-rows: 1fr 1fr;
-  gap: 30px;
+  gap: 20px;
   padding: 15px;
   margin-right: 50px;
 }
@@ -138,10 +138,7 @@ input[type="text"] {
 input[type="text"]:hover {
   background-color: #e5e7eb;
 }
-.bottom-row {
-  display: grid;
-  grid-template-columns: 0.8fr 7fr 1fr;
-}
+
 button {
   color: white;
   background-color: #0290e2;
@@ -197,6 +194,26 @@ button {
 .user-text p {
   font-weight: bold;
 }
+/* Bottom row*/
+.bottom-row {
+  display: grid;
+  grid-template-columns: 1fr 5fr 1fr;
+  align-items: center;
+  gap: 10px;
+}
+.profile-icon-big::before {
+  background-image: url('SVG\'S/cobra.svg');
+  content: "";
+  height: 75px;
+  width: 75px;
+  display: inline-block;
+  background-size: contain;
+  background-repeat: no-repeat;
+  vertical-align: middle;
+}
+.profile-icon-big {
+    justify-self: right;
+}
 /* Main content area */
 .main-content {
   grid-column: 2 / 3;
@@ -237,10 +254,6 @@ button {
   border-radius: 1rem;
   padding: 2rem;
 }
-/* .other > div h1{
-  font-size: 0.7rem;
-  padding: 1rem;
-} */
 .announcements h3 {
   margin-bottom: 2rem;
 }
