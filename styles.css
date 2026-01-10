@@ -138,7 +138,9 @@ input[type="text"] {
 input[type="text"]:hover {
   background-color: #e5e7eb;
 }
-
+.user-text p{
+  font-size: 0.9rem;
+}
 button {
   color: white;
   background-color: #0290e2;
@@ -160,6 +162,9 @@ button {
   margin-left: 30px;
   display: inline-block;
   margin-top: 4px;
+}
+.search-icon {
+  justify-self: right;
 }
 .profile-icon-small::before {
   background-image: url("SVG'S/cobra.svg");
@@ -242,6 +247,40 @@ button {
   background-color: white;
   border-radius: 10px;
 }
+.projects-con > h1 {
+  font-size: 1.5rem;
+}
+.projects-con > p {
+  font-size: 1rem;
+}
+.star::before,
+.eye::before,
+.fork::before {
+  content: '';
+  display: inline-block;
+  height: 20px;
+  width: 20px;
+}
+.star::before{
+    background-image: url('SVG\'S/star-plus-outline.svg');
+}
+.eye::before{
+  background-image: url('SVG\'S/eye-plus-outline.svg');
+}
+.fork::before {
+  background-image: url('SVG\'S/source-fork.svg');
+}
+.projects-con {
+  display: grid;
+  grid-template-rows: 1fr 3fr 30px;
+  gap: 5px;
+}
+.projects-con > div {
+  display: flex;
+  gap: 20px;
+  justify-self: right;
+  margin-right: 10px;
+}
 /* Announcements and Trending Area */
 .other {
   display: grid;
@@ -277,9 +316,41 @@ button {
   display: grid;
   gap: 1rem;
 }
-.trending > div {
-  height: 16rem;
+.trending > div
+ {
+  height: 18rem;
 }
 button:hover {
   opacity: 0.7;
 }
+ .first::before,
+ .second::before,
+ .third::before,
+ .fourth::before {
+  content: '';
+  display: inline-block;
+  height: 50px;
+  width: 50px;
+}
+.first::before {
+    background-image: url('SVG\'S/turkey.svg');
+}
+.second::before {
+  background-image: url('SVG\'S/sweets.svg');
+}
+.third::before {
+  background-image: url('SVG\'S/swatiska.svg');
+}
+.fourth::before {
+  background-image: url('SVG\'S/buddha.svg');
+}
+ .trending > div > div {
+  display: flex;
+  gap: 10px;
+  width: 100%;
+  justify-items: center;
+  align-items: center;
+ }
+ .trending > div > div p {
+  font-size: 0.7rem;
+ }
