@@ -6,6 +6,15 @@
 body,
 html {
   height: 100%;
+  font-family: "Oswald", sans-serif;
+  letter-spacing: 0.1rem;
+}
+
+.oswald-font {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
 }
 .container {
   display: grid;
@@ -66,7 +75,10 @@ input[type="text"] {
   border-radius: 5px;
   width: 100%;
   height: 1.5rem;
-  background-color: #bccbde;
+  background-color: #F3F4F6;
+}
+input[type="text"]:hover {
+  background-color: #E5E7EB;
 }
 .bottom-row {
   display: grid;
@@ -159,4 +171,7 @@ button {
 }
 .trending > div {
   height: 16rem;
+}
+button:hover {
+  opacity: 0.7;
 }
