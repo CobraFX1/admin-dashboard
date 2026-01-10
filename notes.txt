@@ -1,8 +1,0 @@
-Things left to complete the website
-
-- Complete the resizing for the announements and trending sections Done
-- Get the neccessary fonts and apply them Done
-- Get the icons and apply them
-- Get the images and apply them
-- Get the perfect color pallete to make the design attractive and apply them
-- Push and Get the hell out of here
