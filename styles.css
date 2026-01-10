@@ -336,10 +336,10 @@ button:hover {
     background-image: url('SVG\'S/turkey.svg');
 }
 .second::before {
-  background-image: url('SVG\'S/sweets.svg');
+  background-image: url('SVG\'S/turkey.svg');
 }
 .third::before {
-  background-image: url('SVG\'S/swatiska.svg');
+  background-image: url('SVG\'S/turkey.svg');
 }
 .fourth::before {
   background-image: url('SVG\'S/buddha.svg');
